@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-ccpa-breaches"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "California data breach notices (Cal. Civ. Code §1798.82) for Laravel for Rust: register, assess, notify residents by your own target, law enforcement delay, Attorney General sample above 500 residents, the statutory notice format"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches"
+keywords = ["laravel", "ccpa", "breach", "privacy", "california"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
