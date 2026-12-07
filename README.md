@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Breaches
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-breaches?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-breaches/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-breaches?style=flat-square)](LICENSE.md)
+
 California data breach notices (Cal. Civ. Code §1798.82) for [Laravel for Rust](https://laravel.com/rust): register a breach of the security of the system, assess whether residents must be told, notify them "in the most expedient time possible and without unreasonable delay" by a target you set (California fixes no number of days), hold the notice while law enforcement asks (§1798.82(c)), send the Attorney General a sample copy above 500 residents (§1798.82(f)), build the notice in the statutory format (§1798.82(d)(1)) and list what's overdue.
 
 Rust port of [jeffersongoncalves/laravel-ccpa-breaches](https://github.com/jeffersongoncalves/laravel-ccpa-breaches).
