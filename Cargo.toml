@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-ccpa-breaches"
+name = "jeffersongoncalves-laravel-rust-ccpa-breaches"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "California data breach notices (Cal. Civ. Code §1798.82) for Lar
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches"
 keywords = ["laravel", "ccpa", "breach", "privacy", "california"]
+
+[lib]
+name = "laravel_rust_ccpa_breaches"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
